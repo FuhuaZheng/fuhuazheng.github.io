@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none">
+  <title>Fuhua Zheng · Seismology</title>
+  <g stroke-linecap="round" stroke-linejoin="round" style="color:#693aa9">
+    <circle cx="32" cy="9.5" r="6" stroke="currentColor" stroke-width="4.6"/>
+    <path d="M32 16.5V58" stroke="currentColor" stroke-width="5"/>
+    <path d="M9.2 40.5C13 53.6 25.5 51 32 60.5C38.5 51 51 53.6 54.8 40.5" stroke="currentColor" stroke-width="5" fill="none"/>
+    <path d="M6.7 33.2L3 47.2L10 43L18.2 43.2ZM57.3 33.2L61 47.2L54 43L45.8 43.2Z" stroke="currentColor" stroke-width="1.5" fill="currentColor"/>
+    <path d="M4 25H11.5L14 22L17.2 29.5L20.7 17L24.4 33.2L27.5 25H36.5L39.6 16.8L43.3 33L46.8 20.5L50 28L52.5 25H60" stroke="#8955c9" stroke-width="3.6"/>
+  </g>
+</svg>
