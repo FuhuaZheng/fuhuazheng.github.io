@@ -95,7 +95,6 @@ button{font:inherit;padding:0;cursor:pointer;border:0;background:transparent;col
 .identity{display:grid;grid-template-columns:126px 1fr;column-gap:25px;align-items:center;padding-block:16px}
 .portrait{grid-row:1/3;overflow:hidden;border-radius:50%;background:var(--paper);border:4px solid var(--paper)}
 .portrait img{width:100%;transform:scale(1.19);transform-origin:47% 39%}
-.portrait{cursor:zoom-in}
 .name{width:fit-content;font-size:clamp(2.25rem,3.5vw,2.8rem);font-weight:520;letter-spacing:-.043em;line-height:1.08;gap:.28em}
 .name svg{width:.94em;height:.94em;padding:.13em;border-radius:50%;background:#f3e9ff;color:#693aa9;--pulse:#8955c9;margin-top:.04em}
 .role{font-size:1.04rem;font-weight:550;line-height:1.34;color:var(--ink);letter-spacing:-.02em;margin-top:3px}
@@ -273,8 +272,6 @@ dialog a,dialog button{color:var(--accent)}
 dialog button{padding:6px 0}
 .full-figure{overflow:auto;max-height:calc(88dvh - 62px)}
 .full-figure img{width:100%;min-width:840px}
-.portrait-viewer{width:min(90vw,760px);max-height:90dvh;overflow:auto}
-.portrait-viewer img{display:block;width:100%;height:auto;max-height:calc(90dvh - 60px);object-fit:contain}
 body:has(dialog[open]){overflow:hidden}
 @media(pointer:coarse){
   .expand::after{opacity:.96;width:26px;height:26px;top:7px;right:7px;font-size:20px}

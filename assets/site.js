@@ -56,31 +56,6 @@ for (const clip of document.querySelectorAll('.clip')) {
 }
 
 if (typeof HTMLDialogElement !== 'undefined') {
-  const portrait = document.querySelector('.portrait');
-  if (portrait) {
-    const viewer = document.createElement('dialog');
-    viewer.className = 'portrait-viewer';
-    viewer.setAttribute('aria-label', 'Portrait of Fuhua Zheng');
-    const toolbar = document.createElement('div');
-    const title = document.createElement('span');
-    title.textContent = 'Fuhua Zheng';
-    const close = document.createElement('button');
-    close.type = 'button';
-    close.textContent = 'Close ×';
-    const photo = new Image();
-    photo.alt = 'Fuhua Zheng sitting outdoors';
-    toolbar.append(title, close);
-    viewer.append(toolbar, photo);
-    document.body.append(viewer);
-    portrait.addEventListener('click', event => {
-      event.preventDefault();
-      if (!photo.src) photo.src = portrait.href;
-      viewer.showModal();
-      close.focus();
-    });
-    close.addEventListener('click', () => viewer.close());
-    viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
-  }
   document.querySelectorAll('.story figure img').forEach(image => {
     const trigger = document.createElement('button');
     trigger.type = 'button';
